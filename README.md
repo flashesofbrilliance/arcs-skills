@@ -34,6 +34,7 @@ what you want and attach your inputs.
 | Install | What it does | Upstream |
 |---|---|---|
 | `/plugin install resume-tailor@arcs` | Honest, ATS-safe resumes and cover letters, tailored to a role and graded by how checkable each claim is. | [resume-tailor-skill](https://github.com/flashesofbrilliance/resume-tailor-skill) · [site](https://resume-tailor.arcs.care) |
+| `/plugin install honest-proposals@arcs` | Honest fixed-fee proposals from one engagement record: every figure sourced, ranges not quotes, nothing sent for you. | [honest-proposals-skill](https://github.com/flashesofbrilliance/honest-proposals-skill) |
 | `/plugin install rca@arcs` | On-demand root-cause analysis for a specific error: cause, not symptom. | [rca-skill](https://github.com/flashesofbrilliance/rca-skill) |
 | `/plugin install state-sync@arcs` | Scaffolds a committed `snapshot.json` so sessions restore ground-truth state cheaply. | [state-sync-skill](https://github.com/flashesofbrilliance/state-sync-skill) |
 | `/plugin install token-savings-bank@arcs` | Deliberate model-tier / batching / checkpointing on large or cost-metered tasks. | [token-savings-bank](https://github.com/flashesofbrilliance/token-savings-bank) |
