@@ -18,8 +18,15 @@
       },
       "description": "On-demand root-cause analysis for a specific error. Use when a build/test/runtime failure is worth structured treatment — diagnosed at the cause, not the symptom.",
       "license": "MIT",
-      "keywords": ["rca", "debugging", "root-cause", "incident"],
-      "author": { "name": "flashesofbrilliance" }
+      "keywords": [
+        "rca",
+        "debugging",
+        "root-cause",
+        "incident"
+      ],
+      "author": {
+        "name": "flashesofbrilliance"
+      }
     },
     {
       "name": "state-sync",
@@ -31,8 +38,15 @@
       },
       "description": "Scaffolds a committed snapshot.json so any session (local or cloud) restores ground-truth project state cheaply instead of re-deriving it. Run once per project.",
       "license": "MIT",
-      "keywords": ["state", "snapshot", "handoff", "context"],
-      "author": { "name": "flashesofbrilliance" }
+      "keywords": [
+        "state",
+        "snapshot",
+        "handoff",
+        "context"
+      ],
+      "author": {
+        "name": "flashesofbrilliance"
+      }
     },
     {
       "name": "token-savings-bank",
@@ -44,8 +58,15 @@
       },
       "description": "Choose model tier, batching, inline-vs-subagent, and checkpointing deliberately on large/repetitive/cost-metered coding tasks — without trading away correctness.",
       "license": "MIT",
-      "keywords": ["budget", "cost", "efficiency", "model-tier"],
-      "author": { "name": "flashesofbrilliance" }
+      "keywords": [
+        "budget",
+        "cost",
+        "efficiency",
+        "model-tier"
+      ],
+      "author": {
+        "name": "flashesofbrilliance"
+      }
     },
     {
       "name": "fix-toolbar-comments",
@@ -57,8 +78,15 @@
       },
       "description": "Fetch open Vercel Toolbar comment threads, implement the requested fixes, commit, deploy to production, and resolve each thread.",
       "license": "MIT",
-      "keywords": ["vercel", "toolbar", "feedback", "deploy"],
-      "author": { "name": "flashesofbrilliance" }
+      "keywords": [
+        "vercel",
+        "toolbar",
+        "feedback",
+        "deploy"
+      ],
+      "author": {
+        "name": "flashesofbrilliance"
+      }
     },
     {
       "name": "resume-tailor",
@@ -70,8 +98,36 @@
       },
       "description": "Tailor a resume + matching cover letter to a specific role from your real evidence. Honesty-graded and falsifier-gated (refuses to state what it can't defend), lead-with-strengths projected, print-safe with an ATS-plain companion, and run through an adversarial pre-send gauntlet.",
       "license": "MIT",
-      "keywords": ["resume", "cover-letter", "ats", "job-search", "honesty", "falsifier"],
-      "author": { "name": "flashesofbrilliance" }
+      "keywords": [
+        "resume",
+        "cover-letter",
+        "ats",
+        "job-search",
+        "honesty",
+        "falsifier"
+      ],
+      "author": {
+        "name": "flashesofbrilliance"
+      }
+    },
+    {
+      "name": "honest-proposals",
+      "displayName": "Honest Proposals",
+      "source": {
+        "source": "github",
+        "repo": "flashesofbrilliance/honest-proposals-skill",
+        "ref": "main"
+      },
+      "description": "Turn a client's ask into an honest fixed-fee proposal from one engagement record: every figure sourced, ranges not quotes, no price list before the paid step. Stops before sending.",
+      "license": "MIT",
+      "keywords": [
+        "proposals",
+        "consulting",
+        "fixed-fee"
+      ],
+      "author": {
+        "name": "flashesofbrilliance"
+      }
     }
   ]
 }
